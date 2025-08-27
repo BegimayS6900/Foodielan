@@ -7,7 +7,6 @@ import AppRoutes from './routes'
 
 const App = () => {
 
-  
   return (
     <div>
       <Header />
